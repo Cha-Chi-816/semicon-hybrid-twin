@@ -1,4 +1,8 @@
-# `semicon-hybrid-twin`
+# `semicon-hybrid-twin (https://zenodo.org/badge/DOI/10.5281/zenodo.24701487.svg)](https://doi.org/10.5281/zenodo.24701487)
+
+## Citation
+Allen Sr, C. (2026). *Physics-Anchored Hybrid Digital Twins with Innovation-Triggered Drift Resets and Proportional Out-of-Distribution Conformal Calibration for Semiconductor Process Control*. Zenodo. https://doi.org/10.5281/zenodo.24701487
+
 
 **Physics-Anchored Hybrid Digital Twins with Innovation-Triggered Drift Resets and Proportional Out-of-Distribution Conformal Calibration for Semiconductor Process Control**
 
